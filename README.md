@@ -3,7 +3,7 @@
 The attribute `#[TestOnly]`, which marks a class as code no program runs, only tests: a fake when it implements a port, and test support otherwise, such as php-value-equality's `EqualityAssertion`. It declares nothing and does nothing; only the checks read it.
 
 ```php
-use IanFlanagan\PhpTestOnly\Core\TestOnly;
+use IanFlanagan\PhpTestOnly\TestOnly;
 
 #[TestOnly]
 final readonly class FakeClock implements Clock { /* ... */ }

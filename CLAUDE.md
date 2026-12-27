@@ -46,11 +46,11 @@ into `vendor/`: a change to the preset takes effect here at once.
 
 ## Layout
 
-- `src/Core/`: the attribute, in php-ianf-strict-baseline's core layer, beside the value code that fakes and test support may both reference. It has no tests: it declares nothing and nothing runs it
+- `src/`: the attribute. It has no tests: it declares nothing and nothing runs it
 
 ## Decisions made
 
-- A class that no program runs, only tests, says so with the attribute `#[Core\TestOnly]`, which declares nothing and which only the checks read: a fake when it implements a port, and test support otherwise. php-value-equality's `Testing\EqualityAssertion` carries it. It is in `Core/`, as php-result-object's `Value` is, since fakes and test support may both reference value code. The code can't show which code is meant to call it, so the attribute says it, and the role no longer comes from who references the class. Until php-ianf-strict-baseline has the check that reads it, its `Fake` and `Testing` layers still tell these classes by directory.
+- A class that no program runs, only tests, says so with the attribute `#[TestOnly]`, which declares nothing and which only the checks read: a fake when it implements a port, and test support otherwise. php-value-equality's `Testing\EqualityAssertion` carries it. The code can't show which code is meant to call it, so the attribute says it, and the role no longer comes from who references the class. No check reads it yet.
 
 Parallel agent sessions each work in a slot of the agent worktree pool
 (`task agent:start`; see `~/projects/go/agent-worktrees/README.md`), configured by

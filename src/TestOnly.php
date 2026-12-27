@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpTestOnly\Core;
+namespace IanFlanagan\PhpTestOnly;
 
 use Attribute;
 
