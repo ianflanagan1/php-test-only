@@ -917,7 +917,7 @@
             "dist": {
                 "type": "path",
                 "url": "/Users/ian/projects/php/presets/php-preset-ianf-strict-2",
-                "reference": "024d6368b3f3189c733f9a618345860b1735324e"
+                "reference": "a07995d526b95edc10776686aecff9ce1de36523"
             },
             "require": {
                 "friendsofphp/php-cs-fixer": "3.95.33",
@@ -929,7 +929,7 @@
                 "ianflanagan1/phpstan-no-boolean-parameters-or-properties": "^0.1",
                 "ianflanagan1/phpstan-no-building-objects-by-unserializing-database-fetches-or-reflection": "dev-main",
                 "ianflanagan1/phpstan-no-callable-type": "^0.1",
-                "ianflanagan1/phpstan-no-calls-relying-on-unsafe-php-defaults": "dev-main",
+                "ianflanagan1/phpstan-no-calls-relying-on-unsafe-or-unclear-standard-library-defaults": "dev-main",
                 "ianflanagan1/phpstan-no-calls-through-a-name-held-in-a-variable": "^0.1",
                 "ianflanagan1/phpstan-no-clock-reads": "dev-main",
                 "ianflanagan1/phpstan-no-closure-captures-by-reference": "dev-main",
@@ -1547,12 +1547,12 @@
             }
         },
         {
-            "name": "ianflanagan1/phpstan-no-calls-relying-on-unsafe-php-defaults",
+            "name": "ianflanagan1/phpstan-no-calls-relying-on-unsafe-or-unclear-standard-library-defaults",
             "version": "dev-main",
             "dist": {
                 "type": "path",
-                "url": "/Users/ian/projects/php/phpstan-rules/no-calls-relying-on-unsafe-php-defaults",
-                "reference": "f39c8e8e7206e8da2ca11bde2826ec8737467041"
+                "url": "/Users/ian/projects/php/phpstan-rules/no-calls-relying-on-unsafe-or-unclear-standard-library-defaults",
+                "reference": "d95a9427e2c75b3a8f6fc71c7ba4d9cd42811ed4"
             },
             "require": {
                 "php": "^8.3",
@@ -1577,12 +1577,12 @@
             },
             "autoload": {
                 "psr-4": {
-                    "IanFlanagan\\PhpstanRules\\NoCallsRelyingOnUnsafePhpDefaults\\": "src/"
+                    "IanFlanagan\\PhpstanRules\\NoCallsRelyingOnUnsafeOrUnclearStandardLibraryDefaults\\": "src/"
                 }
             },
             "autoload-dev": {
                 "psr-4": {
-                    "IanFlanagan\\PhpstanRules\\NoCallsRelyingOnUnsafePhpDefaults\\Tests\\": "tests/"
+                    "IanFlanagan\\PhpstanRules\\NoCallsRelyingOnUnsafeOrUnclearStandardLibraryDefaults\\Tests\\": "tests/"
                 },
                 "classmap": [
                     "tests/data/"
@@ -1596,7 +1596,7 @@
                     "name": "Ian Flanagan"
                 }
             ],
-            "description": "PHPStan rule reporting a call that leaves a PHP function to an unsafe default",
+            "description": "PHPStan rule reporting a call that leaves a standard-library function to an unsafe or unclear default",
             "keywords": [
                 "default arguments",
                 "phpstan",
