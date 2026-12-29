@@ -4,7 +4,8 @@
     "type": "library",
     "license": "proprietary",
     "require": {
-        "php": "^8.5"
+        "php": "^8.5",
+        "php-64bit": "^8.5"
     },
     "require-dev": {
         "ianflanagan1/php-preset-ianf-strict-2": "dev-main"

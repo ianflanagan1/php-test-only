@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d1bff33089bfe22e952b3210811544f8",
+    "content-hash": "c468bd083a91c0368ab319e5b268e188",
     "packages": [],
     "packages-dev": [
         {
@@ -917,7 +917,7 @@
             "dist": {
                 "type": "path",
                 "url": "/Users/ian/projects/php/presets/php-preset-ianf-strict-2",
-                "reference": "07421fc4de7a287897dad0df00b5c26516819a47"
+                "reference": "b4da507c1ea2c7b01d5cbd210316229ea31a39e1"
             },
             "require": {
                 "friendsofphp/php-cs-fixer": "3.95.33",
@@ -10190,7 +10190,8 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": "^8.5"
+        "php": "^8.5",
+        "php-64bit": "^8.5"
     },
     "platform-dev": {},
     "plugin-api-version": "2.11.0"
