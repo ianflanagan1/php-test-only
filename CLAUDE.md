@@ -51,10 +51,10 @@ into `vendor/`: a change to the preset takes effect here at once.
 
 - A class that no program runs, only tests, says so with the attribute `#[TestOnly]`, which declares nothing and which only the checks read: a fake when it implements a port, and test support otherwise. php-value-equality's `Testing\EqualityAssertion` carries it. The code can't show which code is meant to call it, so the attribute says it, and the role no longer comes from who references the class. No check reads it yet.
 
-Parallel agent sessions each work in a slot of the worktree pool
-(`task pool:start`; see `~/projects/go/pool-worktrees/README.md`), configured by
-`.config/pool-worktrees.toml`. A slot is at `~/pool-worktrees/php/php-test-only/slot-NN`,
-so a path to anything outside the repository must not be relative:
-`devbox.json` and `composer.json` both name the preset through `$HOME`, and each slot installs its own `vendor/` from `composer.lock`.
+Parallel agent sessions each work in a pool worktree (see
+`~/projects/go/pool-worktrees/README.md`), so a path to anything outside the
+repository must not be relative: `devbox.json` and `composer.json` both name the
+preset through `$HOME`, and each pool worktree installs its own `vendor/` from
+`composer.lock`.
 
 @~/projects/go/pool-worktrees/AGENT.md
